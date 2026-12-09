@@ -1,8 +1,8 @@
-function Book() {
+function Book(props) {
   return (
     <>
-      <h1>Let Us C</h1>;
-      <h3>Price: 554.00</h3>
+      <h1>{props.name}</h1>
+      <h3>Price: {props.price}</h3>
     </>
   );
 }
