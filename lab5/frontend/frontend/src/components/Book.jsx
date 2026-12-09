@@ -1,9 +1,12 @@
-import React from 'react'
-
-const book = () => {
+function Book(props) {
   return (
-    <div>book</div>
-  )
+    <div>
+        <h1>{props.name}</h1>
+        <h2>{props.price}</h2>
+        <h2>{props.rating}</h2>
+        <img src={props.image}  />
+    </div>
+  );
 }
 
-export default book
+export default Book;
