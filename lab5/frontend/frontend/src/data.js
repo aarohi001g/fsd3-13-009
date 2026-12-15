@@ -1,122 +1,142 @@
 export const books = [
   {
-    "name": "The Pragmatic Programmer",
-    "price": 49.99,
-    "rating": 4.3,
-    "image": "https://example.com/images/pragmatic-programmer.jpg"
+    id: 1,
+    name: "Clean Code: A Handbook of Agile Software Craftsmanship",
+    price: 39.99,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780132350884-L.jpg",
   },
   {
-    "name": "Clean Code",
-    "price": 44.99,
-    "rating": 4.4,
-    "image": "https://example.com/images/clean-code.jpg"
+    id: 2,
+    name: "The Pragmatic Programmer: Your Journey to Mastery",
+    price: 44.5,
+    rating: 4.8,
+    image: "https://covers.openlibrary.org/b/isbn/9780135957059-L.jpg",
   },
   {
-    "name": "Code Complete",
-    "price": 54.99,
-    "rating": 4.3,
-    "image": "https://example.com/images/code-complete.jpg"
+    id: 3,
+    name: "Designing Data-Intensive Applications",
+    price: 49.99,
+    rating: 4.9,
+    image: "https://covers.openlibrary.org/b/isbn/9781449373320-L.jpg",
   },
   {
-    "name": "Introduction to Algorithms",
-    "price": 89.99,
-    "rating": 4.4,
-    "image": "https://example.com/images/introduction-to-algorithms.jpg"
+    id: 4,
+    name: "Eloquent JavaScript: A Modern Introduction to Programming",
+    price: 29.95,
+    rating: 4.6,
+    image: "https://covers.openlibrary.org/b/isbn/9781593279509-L.jpg",
   },
   {
-    "name": "Design Patterns: Elements of Reusable Object-Oriented Software",
-    "price": 59.99,
-    "rating": 4.2,
-    "image": "https://example.com/images/design-patterns.jpg"
+    id: 5,
+    name: "You Don't Know JS: Up & Going",
+    price: 19.99,
+    rating: 4.6,
+    image: "https://covers.openlibrary.org/b/isbn/9781491924464-L.jpg",
   },
   {
-    "name": "Refactoring: Improving the Design of Existing Code",
-    "price": 52.99,
-    "rating": 4.2,
-    "image": "https://example.com/images/refactoring.jpg"
+    id: 6,
+    name: "JavaScript: The Good Parts",
+    price: 24.99,
+    rating: 4.5,
+    image: "https://covers.openlibrary.org/b/isbn/9780596517748-L.jpg",
   },
   {
-    "name": "The Mythical Man-Month",
-    "price": 34.99,
-    "rating": 4.0,
-    "image": "https://example.com/images/mythical-man-month.jpg"
+    id: 7,
+    name: "Introduction to Algorithms (CLRS)",
+    price: 89.0,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780262033848-L.jpg",
   },
   {
-    "name": "Structure and Interpretation of Computer Programs",
-    "price": 64.99,
-    "rating": 4.5,
-    "image": "https://example.com/images/sicp.jpg"
+    id: 8,
+    name: "Design Patterns: Elements of Reusable Object-Oriented Software",
+    price: 47.99,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780201633610-L.jpg",
   },
   {
-    "name": "Working Effectively with Legacy Code",
-    "price": 47.99,
-    "rating": 4.2,
-    "image": "https://example.com/images/working-effectively-legacy-code.jpg"
+    id: 9,
+    name: "Cracking the Coding Interview",
+    price: 35.95,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780984782857-L.jpg",
   },
   {
-    "name": "Domain-Driven Design",
-    "price": 58.99,
-    "rating": 4.1,
-    "image": "https://example.com/images/domain-driven-design.jpg"
+    id: 10,
+    name: "Refactoring: Improving the Design of Existing Code",
+    price: 45.0,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780134757599-L.jpg",
   },
   {
-    "name": "The Clean Coder",
-    "price": 39.99,
-    "rating": 4.3,
-    "image": "https://example.com/images/clean-coder.jpg"
+    id: 11,
+    name: "Code Complete: A Practical Handbook of Software Construction",
+    price: 42.99,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780735619678-L.jpg",
   },
   {
-    "name": "Head First Design Patterns",
-    "price": 49.99,
-    "rating": 4.3,
-    "image": "https://example.com/images/head-first-design-patterns.jpg"
+    id: 12,
+    name: "Head First Design Patterns",
+    price: 46.5,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9781492078005-L.jpg",
   },
   {
-    "name": "Cracking the Coding Interview",
-    "price": 39.99,
-    "rating": 4.3,
-    "image": "https://example.com/images/cracking-coding-interview.jpg"
+    id: 13,
+    name: "Python Crash Course",
+    price: 32.99,
+    rating: 4.8,
+    image: "https://covers.openlibrary.org/b/isbn/9781593279288-L.jpg",
   },
   {
-    "name": "Code: The Hidden Language of Computer Hardware and Software",
-    "price": 29.99,
-    "rating": 4.4,
-    "image": "https://example.com/images/code-petzold.jpg"
+    id: 14,
+    name: "Fluent Python: Clear, Concise, and Effective Programming",
+    price: 54.99,
+    rating: 4.8,
+    image: "https://covers.openlibrary.org/b/isbn/9781492056355-L.jpg",
   },
   {
-    "name": "Peopleware: Productive Projects and Teams",
-    "price": 38.99,
-    "rating": 4.1,
-    "image": "https://example.com/images/peopleware.jpg"
+    id: 15,
+    name: "Effective Java",
+    price: 43.99,
+    rating: 4.8,
+    image: "https://covers.openlibrary.org/b/isbn/9780134685991-L.jpg",
   },
   {
-    "name": "Programming Pearls",
-    "price": 36.99,
-    "rating": 4.2,
-    "image": "https://example.com/images/programming-pearls.jpg"
+    id: 16,
+    name: "Grokking Algorithms",
+    price: 36.99,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9781617292231-L.jpg",
   },
   {
-    "name": "The Algorithm Design Manual",
-    "price": 74.99,
-    "rating": 4.3,
-    "image": "https://example.com/images/algorithm-design-manual.jpg"
+    id: 17,
+    name: "Structure and Interpretation of Computer Programs (SICP)",
+    price: 52.0,
+    rating: 4.6,
+    image: "https://covers.openlibrary.org/b/isbn/9780262510875-L.jpg",
   },
   {
-    "name": "Continuous Delivery",
-    "price": 49.99,
-    "rating": 4.2,
-    "image": "https://example.com/images/continuous-delivery.jpg"
+    id: 18,
+    name: "The C Programming Language",
+    price: 48.0,
+    rating: 4.8,
+    image: "https://covers.openlibrary.org/b/isbn/9780131103627-L.jpg",
   },
   {
-    "name": "Fluent Python",
-    "price": 59.99,
-    "rating": 4.5,
-    "image": "https://example.com/images/fluent-python.jpg"
+    id: 19,
+    name: "System Design Interview – An Insider's Guide",
+    price: 38.99,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9781736049112-L.jpg",
   },
   {
-    "name": "The Rust Programming Language",
-    "price": 39.99,
-    "rating": 4.6,
-    "image": "https://example.com/images/rust-programming-language.jpg"
-  }
-]
+    id: 20,
+    name: "Don't Make Me Think, Revisited",
+    price: 34.99,
+    rating: 4.7,
+    image: "https://covers.openlibrary.org/b/isbn/9780321965516-L.jpg",
+  },
+];
