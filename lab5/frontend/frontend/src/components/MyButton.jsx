@@ -1,8 +1,10 @@
+import {useState} from 'react'
 const MyButton = () => {
-  let count = 0;
+    const[count,setcount]=useState(0);
+  
 
   const handleClick = () => {
-    count++;
+    setcount(count + 1);
     // alert("button clicked");
     console.log("Count:", count);
   };
